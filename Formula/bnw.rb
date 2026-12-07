@@ -2,18 +2,18 @@ class Bnw < Formula
   desc "Local-first peer-to-peer network for people, agents, and AI capabilities"
   homepage "https://github.com/cellmobs/bnw-releases"
   # The universal macOS build; Linux replaces it with its own below.
-  url "https://github.com/cellmobs/bnw-releases/releases/download/v0.11.13/bnw-0.11.13-universal-apple-darwin.tar.gz"
-  sha256 "7e079298b599820df69632b822fb2141568fd83cc04b6ae6bd70752d8089acfc"
+  url "https://github.com/cellmobs/bnw-releases/releases/download/v0.11.14/bnw-0.11.14-universal-apple-darwin.tar.gz"
+  sha256 "3587fca9e14a1511f45ff1052e7570aed8c3e74f1ad0bb258284e2da9e247399"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_linux do
     on_intel do
-      url "https://github.com/cellmobs/bnw-releases/releases/download/v0.11.13/bnw-0.11.13-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e02eedb62c8ee0401a0b8488b825d597e705dba58a0fa61077bda29ee7dd9fc9"
+      url "https://github.com/cellmobs/bnw-releases/releases/download/v0.11.14/bnw-0.11.14-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c8f663161b96d7decdc84191b8b62c4d04352313ffb88e98ae8abced31d068cb"
     end
     on_arm do
-      url "https://github.com/cellmobs/bnw-releases/releases/download/v0.11.13/bnw-0.11.13-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "87eb4f4eb2af7455d599a872476e71564a1730395c26f745e47201ee16179b5e"
+      url "https://github.com/cellmobs/bnw-releases/releases/download/v0.11.14/bnw-0.11.14-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9aa9fd1b951e92b97f7f4f0845bb253d68e8d0dea9c8405b56eb5a1070285db4"
     end
   end
 
